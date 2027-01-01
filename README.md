@@ -23,9 +23,9 @@ $ ssh abubakar@production
 Welcome back, Software Engineer.
 
 > role     : Python Backend
-> exp      : 2+ years shipping prod systems end-to-end
+> exp      : Hands-on learning and projects since 2023; professional work since 2025
 > stack    : FastAPI · Kubernetes · PostgreSQL · Prometheus
-> now      : leading FBR e-invoicing @ Crypthon Technologies
+> now      : open to remote Python backend and AI automation roles
 > mode     : remote-first · async · owns feature → on-call
 > motto    : "make it reliable, then make it scale"
 ```
@@ -67,13 +67,16 @@ Welcome back, Software Engineer.
 
 <img align="left" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
 
-**Software Developer** · **Crypthon Technologies** &nbsp;`Oct 2025 → now`
-> Owns end-to-end Kubernetes infra — HPA autoscaling, resource limits, HAProxy/Nginx ingress. Built the Prometheus + Grafana + ELK observability stack and real-time chat/notifications (WebSockets, Firebase). **Currently leading FBR e-invoicing integration.**
+**Software Developer** · **Crypthon Technologies** &nbsp;`Oct 2025 → Dec 30, 2026`
+> Managed end-to-end Kubernetes infra — HPA autoscaling, resource limits, HAProxy/Nginx ingress. Built the Prometheus + Grafana + ELK observability stack and real-time chat/notifications (WebSockets, Firebase). **Led work on FBR e-invoicing integration.**
 
 <img align="left" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"/>
 
-**Full Stack Developer** · **DevVerx** &nbsp;`Feb 2025 → Sep 2025`
-> OAuth2/JWT auth across Django + FastAPI, plus query & pagination optimization for large datasets.
+**Software Developer Intern** · **DevVerx** &nbsp;`Aug 2025 → Sep 2025`
+> Worked on Flutter development and REST API integration.
+
+**Independent Learning & Projects** &nbsp;`2023 → Present`
+> Self-directed learning and hands-on projects in Python, backend development, and AI automation. Recent projects include [Forge AI Factory](https://github.com/abubakar-azeem/Forge-AI-Factory) and [ClipForge](https://github.com/abubakar-azeem/clipping_software).
 
 
 <div align="center">
